@@ -1,7 +1,7 @@
 {
   "schema_version": "china-macro-watch-report/1",
-  "as_of": "2026-12-01",
-  "generated_at": "2026-12-01T12:34:16+08:00",
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T20:23:58+08:00",
   "data_updated_at": "2026-12-01T12:33:38+08:00",
   "classification": {
     "observed_data": "Official reported values and evidenced publication dates.",
@@ -287,27 +287,19 @@
     "unknown_release_date_rows_in_ledger": 0
   },
   "quality": {
-    "new_releases": [
-      {
-        "event": "new_release",
-        "series_id": "cn_pmi_new_orders",
-        "observation_period": "2026-11",
-        "value": 49.4,
-        "vintage": "2026-11-30"
-      }
-    ],
+    "new_releases": [],
     "historical_revisions": [],
     "provenance_updates": [],
     "stale_series": [
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 139
+        "age_days": 140
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 445
+        "age_days": 446
       }
     ],
     "missing_periods": [
@@ -413,10 +405,12 @@
     "unknown_release_dates": 0
   },
   "collection": {
-    "status": "success",
-    "last_attempt_at": "2026-12-01T12:34:16+08:00",
-    "errors": [],
-    "new_rows_appended": 1
+    "status": "failed",
+    "last_attempt_at": "2026-12-02T20:23:57+08:00",
+    "errors": [
+      "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html: 502 Server Error: Bad Gateway for url: https://www.stats.gov.cn/sj/zxfb/202607/t20260715_1964123.html"
+    ],
+    "new_rows_appended": 0
   },
   "not_collected": [
     {
