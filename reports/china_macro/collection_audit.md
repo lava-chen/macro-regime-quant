@@ -1,7 +1,7 @@
 # China Macro Data Watch — collection audit
 
 - Status: **success**
-- Finished: `2026-12-07T05:42:20+08:00` (Asia/Shanghai)
+- Finished: `2026-12-08T11:29:14+08:00` (Asia/Shanghai)
 - Window: `2025`–`2026`
 - Ledger rows: 881; appended this run: 0
 
