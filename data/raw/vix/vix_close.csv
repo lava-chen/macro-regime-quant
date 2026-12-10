@@ -9332,3 +9332,4 @@ observation_date,value,available_date,availability_basis
 2026-12-04,21.670000,2026-12-05,fixed_lag
 2026-12-07,23.260000,2026-12-08,fixed_lag
 2026-12-08,21.830000,2026-12-09,fixed_lag
+2026-12-09,20.730000,2026-12-10,fixed_lag
