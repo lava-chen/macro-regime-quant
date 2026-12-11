@@ -1,7 +1,7 @@
 {
   "schema_version": "china-macro-watch-state/1",
-  "last_successful_at": "2026-12-10T13:01:32+08:00",
-  "successful_runs": 59,
+  "last_successful_at": "2026-12-11T15:07:33+08:00",
+  "successful_runs": 60,
   "last_scan_window": {
     "start_year": 2025,
     "end_year": 2026,
