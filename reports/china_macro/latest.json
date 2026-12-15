@@ -1,8 +1,8 @@
 {
   "schema_version": "china-macro-watch-report/1",
-  "as_of": "2026-12-14",
-  "generated_at": "2026-12-14T12:58:41+08:00",
-  "data_updated_at": "2026-12-10T13:00:48+08:00",
+  "as_of": "2026-12-15",
+  "generated_at": "2026-12-15T19:20:28+08:00",
+  "data_updated_at": "2026-12-15T19:20:27+08:00",
   "classification": {
     "observed_data": "Official reported values and evidenced publication dates.",
     "model_inference": "Past-only standardized factors and the Growth/Inflation quadrant label.",
@@ -12,18 +12,18 @@
     "cn_industrial_production": {
       "name": "工业增加值同比",
       "status": "available",
-      "observation_period": "2026-10",
-      "observation_date": "2026-10-31",
-      "available_date": "2026-11-16",
-      "value": 4.8,
-      "previous_observation_period": "2026-09",
-      "previous_value": 5.5,
-      "change_vs_previous_release": -0.7000000000000002,
+      "observation_period": "2026-11",
+      "observation_date": "2026-11-30",
+      "available_date": "2026-12-15",
+      "value": 4.6,
+      "previous_observation_period": "2026-10",
+      "previous_value": 4.8,
+      "change_vs_previous_release": -0.20000000000000018,
       "comparison_basis": "previous published observation; periods may span multiple months",
       "unit": "percent_yoy",
       "reported_as": "percent_yoy",
-      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
-      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
+      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
       "quality_flags": [
         "release_date_has_official_evidence"
       ]
@@ -51,18 +51,18 @@
     "cn_retail_sales_ytd": {
       "name": "社会消费品零售总额累计同比",
       "status": "available",
-      "observation_period": "2026-01/2026-10",
-      "observation_date": "2026-10-31",
-      "available_date": "2026-11-16",
+      "observation_period": "2026-01/2026-11",
+      "observation_date": "2026-11-30",
+      "available_date": "2026-12-15",
       "value": 1.0,
-      "previous_observation_period": "2026-01/2026-09",
-      "previous_value": 1.1,
-      "change_vs_previous_release": -0.10000000000000009,
+      "previous_observation_period": "2026-01/2026-10",
+      "previous_value": 1.0,
+      "change_vs_previous_release": 0.0,
       "comparison_basis": "previous published observation; periods may span multiple months",
       "unit": "percent_yoy",
       "reported_as": "cumulative_ytd_yoy",
-      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html",
-      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html",
+      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
       "quality_flags": [
         "release_date_has_official_evidence",
         "multi_month_period",
@@ -72,18 +72,18 @@
     "cn_fixed_asset_investment": {
       "name": "固定资产投资累计同比",
       "status": "available",
-      "observation_period": "2026-01/2026-10",
-      "observation_date": "2026-10-31",
-      "available_date": "2026-11-16",
-      "value": -8.1,
-      "previous_observation_period": "2026-01/2026-09",
-      "previous_value": -7.2,
-      "change_vs_previous_release": -0.8999999999999995,
+      "observation_period": "2026-01/2026-11",
+      "observation_date": "2026-11-30",
+      "available_date": "2026-12-15",
+      "value": -8.9,
+      "previous_observation_period": "2026-01/2026-10",
+      "previous_value": -8.1,
+      "change_vs_previous_release": -0.8000000000000007,
       "comparison_basis": "previous published observation; periods may span multiple months",
       "unit": "percent_yoy",
       "reported_as": "cumulative_ytd_yoy",
-      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html",
-      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html",
+      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
+      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
       "quality_flags": [
         "release_date_has_official_evidence",
         "multi_month_period",
@@ -155,18 +155,18 @@
     "cn_m1": {
       "name": "M1 同比",
       "status": "available",
-      "observation_period": "2026-10",
-      "observation_date": "2026-10-31",
-      "available_date": "2026-11-13",
-      "value": 4.4,
-      "previous_observation_period": "2026-09",
-      "previous_value": 3.2,
-      "change_vs_previous_release": 1.2000000000000002,
+      "observation_period": "2026-11",
+      "observation_date": "2026-11-30",
+      "available_date": "2026-12-14",
+      "value": 4.2,
+      "previous_observation_period": "2026-10",
+      "previous_value": 4.4,
+      "change_vs_previous_release": -0.20000000000000018,
       "comparison_basis": "previous published observation; periods may span multiple months",
       "unit": "percent_yoy",
       "reported_as": "percent_yoy",
-      "source_value_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026111317040354319/index.html",
-      "availability_evidence_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026111317040354319/index.html",
+      "source_value_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141/index.html",
+      "availability_evidence_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141/index.html",
       "quality_flags": [
         "release_date_has_official_evidence"
       ]
@@ -174,18 +174,18 @@
     "cn_m2": {
       "name": "M2 同比",
       "status": "available",
-      "observation_period": "2026-10",
-      "observation_date": "2026-10-31",
-      "available_date": "2026-11-13",
+      "observation_period": "2026-11",
+      "observation_date": "2026-11-30",
+      "available_date": "2026-12-14",
       "value": 7.1,
-      "previous_observation_period": "2026-09",
-      "previous_value": 7.2,
-      "change_vs_previous_release": -0.10000000000000053,
+      "previous_observation_period": "2026-10",
+      "previous_value": 7.1,
+      "change_vs_previous_release": 0.0,
       "comparison_basis": "previous published observation; periods may span multiple months",
       "unit": "percent_yoy",
       "reported_as": "percent_yoy",
-      "source_value_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026111317040354319/index.html",
-      "availability_evidence_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026111317040354319/index.html",
+      "source_value_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141/index.html",
+      "availability_evidence_url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141/index.html",
       "quality_flags": [
         "release_date_has_official_evidence"
       ]
@@ -219,15 +219,15 @@
   "factors": {
     "growth": {
       "status": "available",
-      "score": -0.7032379524318904,
+      "score": -0.7840075528507197,
       "previous_score": -0.7439748495763923,
-      "change": 0.040736897144501905,
+      "change": -0.0400327032743274,
       "state": "below_expanding_mean",
       "minimum_prior_observations": 36,
       "contributions": {
-        "industrial_production_yoy": -0.025723190155518535,
+        "industrial_production_yoy": -0.06714754832804169,
         "retail_sales_yoy": -0.12655140356201636,
-        "fixed_asset_investment_ytd_yoy": -0.5316367208361763,
+        "fixed_asset_investment_ytd_yoy": -0.5709819630824825,
         "pmi_new_orders": -0.019326637878179172
       }
     },
@@ -245,13 +245,13 @@
     },
     "liquidity": {
       "status": "available",
-      "score": -0.9198730755898517,
+      "score": -0.9280583081974855,
       "previous_score": -0.9259010533516987,
-      "change": 0.006027977761847048,
+      "change": -0.0021572548457867713,
       "state": "below_expanding_mean",
       "minimum_prior_observations": 36,
       "contributions": {
-        "m1_yoy": -0.1688244349013749,
+        "m1_yoy": -0.17700966750900882,
         "m2_yoy": -0.22776268840408911,
         "tsf_stock_yoy": -0.5232859522843876
       }
@@ -282,24 +282,60 @@
       "cn_10y",
       "cn_core_cpi"
     ],
-    "official_release_rows": 881,
+    "official_release_rows": 886,
     "official_release_evidence_rate": 1.0,
     "unknown_release_date_rows_in_ledger": 0
   },
   "quality": {
-    "new_releases": [],
+    "new_releases": [
+      {
+        "event": "new_release",
+        "series_id": "cn_industrial_production",
+        "observation_period": "2026-11",
+        "value": 4.6,
+        "vintage": "2026-12-15"
+      },
+      {
+        "event": "new_release",
+        "series_id": "cn_retail_sales_ytd",
+        "observation_period": "2026-01/2026-11",
+        "value": 1.0,
+        "vintage": "2026-12-15"
+      },
+      {
+        "event": "new_release",
+        "series_id": "cn_fixed_asset_investment",
+        "observation_period": "2026-01/2026-11",
+        "value": -8.9,
+        "vintage": "2026-12-15"
+      },
+      {
+        "event": "new_release",
+        "series_id": "cn_m1",
+        "observation_period": "2026-11",
+        "value": 4.2,
+        "vintage": "2026-12-14"
+      },
+      {
+        "event": "new_release",
+        "series_id": "cn_m2",
+        "observation_period": "2026-11",
+        "value": 7.1,
+        "vintage": "2026-12-14"
+      }
+    ],
     "historical_revisions": [],
     "provenance_updates": [],
     "stale_series": [
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 152
+        "age_days": 153
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 458
+        "age_days": 459
       }
     ],
     "missing_periods": [
@@ -406,9 +442,9 @@
   },
   "collection": {
     "status": "success",
-    "last_attempt_at": "2026-12-14T12:58:40+08:00",
+    "last_attempt_at": "2026-12-15T19:20:28+08:00",
     "errors": [],
-    "new_rows_appended": 0
+    "new_rows_appended": 5
   },
   "not_collected": [
     {
