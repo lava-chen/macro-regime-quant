@@ -9,6 +9,11 @@
   },
   "last_full_scan_at": "2026-10-11T02:34:11+08:00",
   "resume_policy": "repeat failed scan window; existing snapshots remain immutable",
-  "last_failed_at": "2026-12-02T20:23:57+08:00",
-  "last_failure_count": 1
+  "last_failed_at": "2026-12-16T15:09:05+08:00",
+  "last_failure_count": 2,
+  "pending_scan_window": {
+    "start_year": 2025,
+    "end_year": 2026,
+    "full_rescan": false
+  }
 }

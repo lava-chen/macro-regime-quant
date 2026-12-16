@@ -1,9 +1,9 @@
 {
   "schema_version": "china-macro-watch-audit/1",
-  "status": "success",
-  "started_at": "2026-12-15T19:12:43+08:00",
-  "finished_at": "2026-12-15T19:20:28+08:00",
-  "as_of": "2026-12-15",
+  "status": "failed",
+  "started_at": "2026-12-16T14:54:40+08:00",
+  "finished_at": "2026-12-16T15:09:05+08:00",
+  "as_of": "2026-12-16",
   "scan_window": {
     "start_year": 2025,
     "end_year": 2026,
@@ -15,14 +15,14 @@
     "nbs": {
       "listing_pages_scanned": 67,
       "candidate_articles": 132,
-      "fetch_error_count": 0,
+      "fetch_error_count": 16,
       "unparsed_candidate_count": 0,
       "series": {
         "cn_industrial_production": {
-          "rows": 21,
+          "rows": 18,
           "first_observation": "2025-02-28",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 21,
+          "confirmed_release_dates": 18,
           "unknown_release_dates": 0
         },
         "cn_retail_sales": {
@@ -33,24 +33,24 @@
           "unknown_release_dates": 0
         },
         "cn_retail_sales_ytd": {
-          "rows": 9,
+          "rows": 7,
           "first_observation": "2025-02-28",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 9,
+          "confirmed_release_dates": 7,
           "unknown_release_dates": 0
         },
         "cn_fixed_asset_investment": {
-          "rows": 21,
+          "rows": 18,
           "first_observation": "2025-02-28",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 21,
+          "confirmed_release_dates": 18,
           "unknown_release_dates": 0
         },
         "cn_cpi": {
-          "rows": 23,
+          "rows": 21,
           "first_observation": "2025-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 23,
+          "confirmed_release_dates": 21,
           "unknown_release_dates": 0
         },
         "cn_core_cpi": {
@@ -61,21 +61,21 @@
           "unknown_release_dates": 0
         },
         "cn_ppi": {
-          "rows": 23,
+          "rows": 20,
           "first_observation": "2025-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 23,
+          "confirmed_release_dates": 20,
           "unknown_release_dates": 0
         },
         "cn_pmi_new_orders": {
-          "rows": 23,
+          "rows": 20,
           "first_observation": "2025-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 23,
+          "confirmed_release_dates": 20,
           "unknown_release_dates": 0
         }
       },
-      "downloaded_at": "2026-12-15T19:19:32+08:00"
+      "downloaded_at": "2026-12-16T15:08:16+08:00"
     },
     "pboc": {
       "listing_pages_scanned": 38,
@@ -105,98 +105,43 @@
           "unknown_release_dates": 0
         }
       },
-      "downloaded_at": "2026-12-15T19:20:27+08:00"
+      "downloaded_at": "2026-12-16T15:09:05+08:00"
     }
   },
-  "errors": [],
-  "new_rows_appended": 5,
-  "events": [
-    {
-      "event": "new_release",
-      "series_id": "cn_industrial_production",
-      "observation_period": "2026-11",
-      "value": 4.6,
-      "vintage": "2026-12-15"
-    },
-    {
-      "event": "new_release",
-      "series_id": "cn_retail_sales_ytd",
-      "observation_period": "2026-01/2026-11",
-      "value": 1.0,
-      "vintage": "2026-12-15"
-    },
-    {
-      "event": "new_release",
-      "series_id": "cn_fixed_asset_investment",
-      "observation_period": "2026-01/2026-11",
-      "value": -8.9,
-      "vintage": "2026-12-15"
-    },
-    {
-      "event": "new_release",
-      "series_id": "cn_m1",
-      "observation_period": "2026-11",
-      "value": 4.2,
-      "vintage": "2026-12-14"
-    },
-    {
-      "event": "new_release",
-      "series_id": "cn_m2",
-      "observation_period": "2026-11",
-      "value": 7.1,
-      "vintage": "2026-12-14"
-    }
+  "errors": [
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202606/t20260610_1963922.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202606/t20260610_1963922.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202605/t20260531_1963824.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=10)",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963731.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=10)",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963730.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202605/t20260518_1963730.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202605/t20260518_1963727.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202605/t20260518_1963727.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202605/t20260511_1963659.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202605/t20260511_1963659.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202605/t20260511_1963658.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202605/t20260511_1963658.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202604/t20260430_1963473.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=10)",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962782.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202603/t20260316_1962782.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962784.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202603/t20260316_1962784.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202603/t20260316_1962786.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=10)",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202603/t20260309_1962732.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202603/t20260309_1962732.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202603/t20260309_1962729.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=10)",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202603/t20260304_1962699.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202603/t20260304_1962699.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202604/t20260416_1963329.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Max retries exceeded with url: /sj/zxfb/202604/t20260416_1963329.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.stats.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+    "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962326.html: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=10)"
   ],
+  "new_rows_appended": 0,
+  "events": [],
   "quality": {
-    "new_releases": [
-      {
-        "event": "new_release",
-        "series_id": "cn_industrial_production",
-        "observation_period": "2026-11",
-        "value": 4.6,
-        "vintage": "2026-12-15"
-      },
-      {
-        "event": "new_release",
-        "series_id": "cn_retail_sales_ytd",
-        "observation_period": "2026-01/2026-11",
-        "value": 1.0,
-        "vintage": "2026-12-15"
-      },
-      {
-        "event": "new_release",
-        "series_id": "cn_fixed_asset_investment",
-        "observation_period": "2026-01/2026-11",
-        "value": -8.9,
-        "vintage": "2026-12-15"
-      },
-      {
-        "event": "new_release",
-        "series_id": "cn_m1",
-        "observation_period": "2026-11",
-        "value": 4.2,
-        "vintage": "2026-12-14"
-      },
-      {
-        "event": "new_release",
-        "series_id": "cn_m2",
-        "observation_period": "2026-11",
-        "value": 7.1,
-        "vintage": "2026-12-14"
-      }
-    ],
+    "new_releases": [],
     "historical_revisions": [],
     "provenance_updates": [],
     "stale_series": [
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 153
+        "age_days": 154
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 459
+        "age_days": 460
       }
     ],
     "missing_periods": [
