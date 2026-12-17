@@ -1,7 +1,7 @@
 {
   "schema_version": "china-macro-watch-report/1",
-  "as_of": "2026-12-17",
-  "generated_at": "2026-12-17T06:10:13+08:00",
+  "as_of": "2026-12-18",
+  "generated_at": "2026-12-18T02:56:11+08:00",
   "data_updated_at": "2026-12-15T19:20:27+08:00",
   "classification": {
     "observed_data": "Official reported values and evidenced publication dates.",
@@ -294,12 +294,12 @@
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 155
+        "age_days": 156
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 461
+        "age_days": 462
       }
     ],
     "missing_periods": [
@@ -405,14 +405,9 @@
     "unknown_release_dates": 0
   },
   "collection": {
-    "status": "failed",
-    "last_attempt_at": "2026-12-17T06:10:12+08:00",
-    "errors": [
-      "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202511/t20251130_1961945.html: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/202511/t20251130_1961945.html",
-      "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961856.html: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961856.html",
-      "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961854.html: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961854.html",
-      "nbs: Could not fetch official source page https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961852.html: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/202511/t20251114_1961852.html"
-    ],
+    "status": "success",
+    "last_attempt_at": "2026-12-18T02:56:10+08:00",
+    "errors": [],
     "new_rows_appended": 0
   },
   "not_collected": [

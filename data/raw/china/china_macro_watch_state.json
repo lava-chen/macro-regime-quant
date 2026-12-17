@@ -1,7 +1,7 @@
 {
   "schema_version": "china-macro-watch-state/1",
-  "last_successful_at": "2026-12-15T19:20:28+08:00",
-  "successful_runs": 64,
+  "last_successful_at": "2026-12-18T02:56:10+08:00",
+  "successful_runs": 65,
   "last_scan_window": {
     "start_year": 2025,
     "end_year": 2026,
@@ -10,10 +10,5 @@
   "last_full_scan_at": "2026-10-11T02:34:11+08:00",
   "resume_policy": "repeat failed scan window; existing snapshots remain immutable",
   "last_failed_at": "2026-12-17T06:10:12+08:00",
-  "last_failure_count": 3,
-  "pending_scan_window": {
-    "start_year": 2025,
-    "end_year": 2026,
-    "full_rescan": false
-  }
+  "last_failure_count": 3
 }
