@@ -1,7 +1,7 @@
 {
   "schema_version": "china-macro-watch-report/1",
-  "as_of": "2026-12-24",
-  "generated_at": "2026-12-24T03:52:11+08:00",
+  "as_of": "2026-12-25",
+  "generated_at": "2026-12-25T03:53:00+08:00",
   "data_updated_at": "2026-12-15T19:20:27+08:00",
   "classification": {
     "observed_data": "Official reported values and evidenced publication dates.",
@@ -294,12 +294,12 @@
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 162
+        "age_days": 163
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 468
+        "age_days": 469
       }
     ],
     "missing_periods": [
@@ -406,7 +406,7 @@
   },
   "collection": {
     "status": "success",
-    "last_attempt_at": "2026-12-24T03:52:09+08:00",
+    "last_attempt_at": "2026-12-25T03:52:59+08:00",
     "errors": [],
     "new_rows_appended": 0
   },
