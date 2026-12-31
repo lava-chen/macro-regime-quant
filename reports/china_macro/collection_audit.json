@@ -1,12 +1,12 @@
 {
   "schema_version": "china-macro-watch-audit/1",
   "status": "success",
-  "started_at": "2026-12-31T04:34:33+08:00",
-  "finished_at": "2026-12-31T04:39:31+08:00",
-  "as_of": "2026-12-31",
+  "started_at": "2027-01-01T04:47:41+08:00",
+  "finished_at": "2027-01-01T04:50:15+08:00",
+  "as_of": "2027-01-01",
   "scan_window": {
-    "start_year": 2025,
-    "end_year": 2026,
+    "start_year": 2026,
+    "end_year": 2027,
     "full_rescan": false
   },
   "time_zone": "Asia/Shanghai",
@@ -14,43 +14,43 @@
   "sources": {
     "nbs": {
       "listing_pages_scanned": 67,
-      "candidate_articles": 132,
+      "candidate_articles": 64,
       "fetch_error_count": 0,
       "unparsed_candidate_count": 0,
       "series": {
         "cn_industrial_production": {
-          "rows": 21,
-          "first_observation": "2025-02-28",
+          "rows": 10,
+          "first_observation": "2026-02-28",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 21,
+          "confirmed_release_dates": 10,
           "unknown_release_dates": 0
         },
         "cn_retail_sales": {
-          "rows": 12,
-          "first_observation": "2025-03-31",
+          "rows": 2,
+          "first_observation": "2026-03-31",
           "last_observation": "2026-06-30",
-          "confirmed_release_dates": 12,
+          "confirmed_release_dates": 2,
           "unknown_release_dates": 0
         },
         "cn_retail_sales_ytd": {
-          "rows": 9,
-          "first_observation": "2025-02-28",
+          "rows": 8,
+          "first_observation": "2026-02-28",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 9,
+          "confirmed_release_dates": 8,
           "unknown_release_dates": 0
         },
         "cn_fixed_asset_investment": {
-          "rows": 21,
-          "first_observation": "2025-02-28",
+          "rows": 10,
+          "first_observation": "2026-02-28",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 21,
+          "confirmed_release_dates": 10,
           "unknown_release_dates": 0
         },
         "cn_cpi": {
-          "rows": 23,
-          "first_observation": "2025-01-31",
+          "rows": 11,
+          "first_observation": "2026-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 23,
+          "confirmed_release_dates": 11,
           "unknown_release_dates": 0
         },
         "cn_core_cpi": {
@@ -61,70 +61,86 @@
           "unknown_release_dates": 0
         },
         "cn_ppi": {
-          "rows": 23,
-          "first_observation": "2025-01-31",
+          "rows": 11,
+          "first_observation": "2026-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 23,
+          "confirmed_release_dates": 11,
           "unknown_release_dates": 0
         },
         "cn_pmi_new_orders": {
-          "rows": 23,
-          "first_observation": "2025-01-31",
-          "last_observation": "2026-11-30",
-          "confirmed_release_dates": 23,
+          "rows": 12,
+          "first_observation": "2026-01-31",
+          "last_observation": "2026-12-31",
+          "confirmed_release_dates": 12,
           "unknown_release_dates": 0
         }
       },
-      "downloaded_at": "2026-12-31T04:39:03+08:00"
+      "downloaded_at": "2027-01-01T04:49:56+08:00"
     },
     "pboc": {
       "listing_pages_scanned": 38,
-      "candidate_articles": 29,
+      "candidate_articles": 11,
       "fetch_error_count": 0,
       "unparsed_candidate_count": 0,
       "series": {
         "cn_m1": {
-          "rows": 22,
-          "first_observation": "2025-02-28",
+          "rows": 11,
+          "first_observation": "2026-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 22,
+          "confirmed_release_dates": 11,
           "unknown_release_dates": 0
         },
         "cn_m2": {
-          "rows": 22,
-          "first_observation": "2025-02-28",
+          "rows": 11,
+          "first_observation": "2026-01-31",
           "last_observation": "2026-11-30",
-          "confirmed_release_dates": 22,
+          "confirmed_release_dates": 11,
           "unknown_release_dates": 0
         },
         "cn_tsf_stock_yoy": {
-          "rows": 7,
-          "first_observation": "2025-02-28",
-          "last_observation": "2025-08-31",
-          "confirmed_release_dates": 7,
+          "rows": 0,
+          "first_observation": null,
+          "last_observation": null,
+          "confirmed_release_dates": 0,
           "unknown_release_dates": 0
         }
       },
-      "downloaded_at": "2026-12-31T04:39:31+08:00"
+      "downloaded_at": "2027-01-01T04:50:14+08:00"
     }
   },
   "errors": [],
-  "new_rows_appended": 0,
-  "events": [],
+  "new_rows_appended": 1,
+  "events": [
+    {
+      "event": "new_release",
+      "series_id": "cn_pmi_new_orders",
+      "observation_period": "2026-12",
+      "value": 49.3,
+      "vintage": "2026-12-31"
+    }
+  ],
   "quality": {
-    "new_releases": [],
+    "new_releases": [
+      {
+        "event": "new_release",
+        "series_id": "cn_pmi_new_orders",
+        "observation_period": "2026-12",
+        "value": 49.3,
+        "vintage": "2026-12-31"
+      }
+    ],
     "historical_revisions": [],
     "provenance_updates": [],
     "stale_series": [
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 169
+        "age_days": 170
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 475
+        "age_days": 476
       }
     ],
     "missing_periods": [
@@ -230,5 +246,5 @@
     "unknown_release_dates": 0
   },
   "ledger": "data/raw/china/china_macro_snapshots.csv",
-  "ledger_rows": 888
+  "ledger_rows": 889
 }

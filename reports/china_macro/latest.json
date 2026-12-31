@@ -1,8 +1,8 @@
 {
   "schema_version": "china-macro-watch-report/1",
-  "as_of": "2026-12-31",
-  "generated_at": "2026-12-31T04:39:31+08:00",
-  "data_updated_at": "2026-12-15T19:20:27+08:00",
+  "as_of": "2027-01-01",
+  "generated_at": "2027-01-01T04:50:16+08:00",
+  "data_updated_at": "2027-01-01T04:49:56+08:00",
   "classification": {
     "observed_data": "Official reported values and evidenced publication dates.",
     "model_inference": "Past-only standardized factors and the Growth/Inflation quadrant label.",
@@ -136,18 +136,18 @@
     "cn_pmi_new_orders": {
       "name": "制造业 PMI 新订单",
       "status": "available",
-      "observation_period": "2026-11",
-      "observation_date": "2026-11-30",
-      "available_date": "2026-11-30",
-      "value": 49.4,
-      "previous_observation_period": "2026-10",
+      "observation_period": "2026-12",
+      "observation_date": "2026-12-31",
+      "available_date": "2026-12-31",
+      "value": 49.3,
+      "previous_observation_period": "2026-11",
       "previous_value": 49.4,
-      "change_vs_previous_release": 0.0,
+      "change_vs_previous_release": -0.10000000000000142,
       "comparison_basis": "previous published observation; periods may span multiple months",
       "unit": "index_points",
       "reported_as": "index_points",
-      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
-      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "source_value_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+      "availability_evidence_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
       "quality_flags": [
         "release_date_has_official_evidence"
       ]
@@ -219,41 +219,41 @@
   "factors": {
     "growth": {
       "status": "available",
-      "score": -0.7840075528507197,
-      "previous_score": -0.7439748495763923,
-      "change": -0.0400327032743274,
+      "score": -0.7617601656855422,
+      "previous_score": -0.8024421920575984,
+      "change": 0.0406820263720562,
       "state": "below_expanding_mean",
       "minimum_prior_observations": 36,
       "contributions": {
-        "industrial_production_yoy": -0.06714754832804169,
-        "retail_sales_yoy": -0.12655140356201636,
-        "fixed_asset_investment_ytd_yoy": -0.5709819630824825,
-        "pmi_new_orders": -0.019326637878179172
+        "industrial_production_yoy": -0.0665942591828687,
+        "retail_sales_yoy": -0.1251334464994701,
+        "fixed_asset_investment_ytd_yoy": -0.5325719881205472,
+        "pmi_new_orders": -0.0374604718826561
       }
     },
     "inflation": {
       "status": "available",
-      "score": 0.3425175299573497,
-      "previous_score": 0.4550046339251863,
-      "change": -0.11248710396783662,
+      "score": 0.3357116839213771,
+      "previous_score": 0.3425175299573497,
+      "change": -0.0068058460359725625,
       "state": "above_expanding_mean",
       "minimum_prior_observations": 36,
       "contributions": {
-        "cpi_yoy": -0.09144419600107129,
-        "ppi_yoy": 0.433961725958421
+        "cpi_yoy": -0.09069866417722156,
+        "ppi_yoy": 0.4264103480985986
       }
     },
     "liquidity": {
       "status": "available",
-      "score": -0.9280583081974855,
-      "previous_score": -0.9259010533516987,
-      "change": -0.0021572548457867713,
+      "score": -0.9221203997846253,
+      "previous_score": -0.9280583081974855,
+      "change": 0.005937908412860127,
       "state": "below_expanding_mean",
       "minimum_prior_observations": 36,
       "contributions": {
-        "m1_yoy": -0.17700966750900882,
-        "m2_yoy": -0.22776268840408911,
-        "tsf_stock_yoy": -0.5232859522843876
+        "m1_yoy": -0.1764576097571385,
+        "m2_yoy": -0.22649040619651625,
+        "tsf_stock_yoy": -0.5191723838309706
       }
     },
     "real_rate": {
@@ -282,24 +282,32 @@
       "cn_10y",
       "cn_core_cpi"
     ],
-    "official_release_rows": 886,
+    "official_release_rows": 887,
     "official_release_evidence_rate": 1.0,
     "unknown_release_date_rows_in_ledger": 0
   },
   "quality": {
-    "new_releases": [],
+    "new_releases": [
+      {
+        "event": "new_release",
+        "series_id": "cn_pmi_new_orders",
+        "observation_period": "2026-12",
+        "value": 49.3,
+        "vintage": "2026-12-31"
+      }
+    ],
     "historical_revisions": [],
     "provenance_updates": [],
     "stale_series": [
       {
         "series_id": "cn_retail_sales",
         "latest_period": "2026-06",
-        "age_days": 169
+        "age_days": 170
       },
       {
         "series_id": "cn_tsf_stock_yoy",
         "latest_period": "2025-08",
-        "age_days": 475
+        "age_days": 476
       }
     ],
     "missing_periods": [
@@ -406,9 +414,9 @@
   },
   "collection": {
     "status": "success",
-    "last_attempt_at": "2026-12-31T04:39:31+08:00",
+    "last_attempt_at": "2027-01-01T04:50:15+08:00",
     "errors": [],
-    "new_rows_appended": 0
+    "new_rows_appended": 1
   },
   "not_collected": [
     {
